@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"hub","type":"text","text":"# VIDZUR VAULT\n### 10-Folder Spine · AUM136","x":-130,"y":-700,"width":260,"height":80,"color":"6"},
+		{"id":"ariadne","type":"text","text":"**000-ARIADNE**\nVault governance\nRules · Indexes · Templates · Meta","x":-660,"y":-560,"width":240,"height":100},
+		{"id":"edu","type":"text","text":"**01-EDU**\nEducation platform\nALETHEIA · Content · Theory","x":-390,"y":-560,"width":240,"height":100},
+		{"id":"terra","type":"text","text":"**02-TERRA**\nSurvival knowledge\nCivilizations · Datasets · Maps","x":-120,"y":-560,"width":240,"height":100},
+		{"id":"foundry","type":"text","text":"**03-FOUNDRY**\nHardware & infrastructure\nMachines · Mesh · Specs","x":150,"y":-560,"width":240,"height":100},
+		{"id":"techne","type":"text","text":"**04-TECHNE**\nAgent & software design\nPatterns · Modules · Specs","x":420,"y":-560,"width":240,"height":100},
+		{"id":"pantheon","type":"text","text":"**05-PANTHEON**\nAI session archive\nProtocols · Observations","x":-660,"y":-410,"width":240,"height":100},
+		{"id":"praxis","type":"text","text":"**06-PRAXIS**\nOperations & execution\nBuilds · Tasks · Logs · Scripts","x":-390,"y":-410,"width":240,"height":100},
+		{"id":"archaion","type":"text","text":"**07-ARCHAION** ← NEW\nPrivate archive\nMNEMOSYNE · PROFILES · STORAGE","x":-120,"y":-410,"width":240,"height":110,"color":"4"},
+		{"id":"logos","type":"text","text":"**08-LOGOS**\nBook series & philosophy\nWritten works · ConceptID","x":150,"y":-410,"width":240,"height":100},
+		{"id":"mysterium","type":"text","text":"**09-MYSTERIUM**\nSacred geometry & esoterica\nThe deep patterns","x":420,"y":-410,"width":240,"height":100},
+		{"id":"why-note","type":"text","text":"### Why ARCHAION?\n\n**ARCHAION** (Greek: ἀρχαῖον) = ancient / archive\n\nPreviously lived as PRAXIS/ARCHAION/ — a subfolder that never fit operationally. Promoting it to 07 gives the private data layer an explicit, intentional home.\n\n**Not a gap fill.** This was always here — just unnamed at the top level.\n\n**Excluded from public repo** entirely via .gitignore.\n\nThis is the boundary between **project** and **person**.","x":700,"y":-480,"width":320,"height":260,"color":"3"},
+		{"id":"priv-label","type":"text","text":"## 07-ARCHAION contents\n*Private — excluded from public repo*","x":-400,"y":-250,"width":560,"height":50,"color":"1"},
+		{"id":"mnemosyne-node","type":"text","text":"**MNEMOSYNE**\nAI session logs\nDate-prefixed archives\nAll platforms (Claude, Grok…)","x":-500,"y":-155,"width":220,"height":110},
+		{"id":"profiles-node","type":"text","text":"**PROFILES**\nLearner data\nReal names · Progress\nSchema defined in TECHNE","x":-250,"y":-155,"width":220,"height":110},
+		{"id":"storage-node","type":"text","text":"**STORAGE**\nPersonal media refs\nMovies · Music · STL\nMoved from 03-FOUNDRY","x":0,"y":-155,"width":220,"height":110},
+		{"id":"migration","type":"text","text":"**Migration map:**\n\n06-PRAXIS/ARCHAION/MNEMOSYNE\n→ 07-ARCHAION/MNEMOSYNE\n\n06-PRAXIS/ARCHAION/PROFILES\n→ 07-ARCHAION/PROFILES\n\n03-FOUNDRY/STORAGE\n→ 07-ARCHAION/STORAGE\n\n06-PRAXIS keeps:\nBUILDS · TASKS · LOGS · SCRIPTORIUM\n\n03-FOUNDRY keeps:\nHardware specs · YGGDRASIL mesh","x":270,"y":-180,"width":320,"height":200,"color":"2"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"hub","fromSide":"bottom","toNode":"ariadne","toSide":"top"},
+		{"id":"e2","fromNode":"hub","fromSide":"bottom","toNode":"edu","toSide":"top"},
+		{"id":"e3","fromNode":"hub","fromSide":"bottom","toNode":"terra","toSide":"top"},
+		{"id":"e4","fromNode":"hub","fromSide":"bottom","toNode":"foundry","toSide":"top"},
+		{"id":"e5","fromNode":"hub","fromSide":"bottom","toNode":"techne","toSide":"top"},
+		{"id":"e6","fromNode":"hub","fromSide":"bottom","toNode":"pantheon","toSide":"top"},
+		{"id":"e7","fromNode":"hub","fromSide":"bottom","toNode":"praxis","toSide":"top"},
+		{"id":"e8","fromNode":"hub","fromSide":"bottom","toNode":"archaion","toSide":"top"},
+		{"id":"e9","fromNode":"hub","fromSide":"bottom","toNode":"logos","toSide":"top"},
+		{"id":"e10","fromNode":"hub","fromSide":"bottom","toNode":"mysterium","toSide":"top"},
+		{"id":"e11","fromNode":"archaion","fromSide":"bottom","toNode":"mnemosyne-node","toSide":"top"},
+		{"id":"e12","fromNode":"archaion","fromSide":"bottom","toNode":"profiles-node","toSide":"top"},
+		{"id":"e13","fromNode":"archaion","fromSide":"bottom","toNode":"storage-node","toSide":"top"}
+	]
+}

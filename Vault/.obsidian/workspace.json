@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "ab2197b556caff55",
+    "type": "split",
+    "children": [
+      {
+        "id": "75bc05ac94174de7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1a0480138fa7ff9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "07-ARCHAION/PROFILES/_NAME-CANDIDATE-LIST.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_NAME-CANDIDATE-LIST"
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3a9d460700961a3a",
+    "type": "split",
+    "children": [
+      {
+        "id": "71e2965672502ad1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30c089805157d76d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "907fb05b8a8f5f60",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "01c5c60ff1056822",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "5e847103b51f7895",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8e3e40a1c83ffa6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6ca83369ae485ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "07-ARCHAION/PROFILES/_NAME-CANDIDATE-LIST.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for _NAME-CANDIDATE-LIST"
+            }
+          },
+          {
+            "id": "ddd71c5f42bbe535",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "05-PANTHEON/SANGHA/CLAUDE-OPUS/_OPUS-PROTOCOL.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from _OPUS-PROTOCOL"
+            }
+          },
+          {
+            "id": "ed0d189b012a4cc0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1a344d09e5e6981d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "dd32d71ab49ee7f4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "05-PANTHEON/SANGHA/CLAUDE-OPUS/_OPUS-PROTOCOL.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of _OPUS-PROTOCOL"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "custom-sort:Toggle custom sorting": false,
+      "templater-obsidian:Templater": false,
+      "workspaces:Manage workspace layouts": false
+    }
+  },
+  "active": "1a0480138fa7ff9e",
+  "lastOpenFiles": [
+    "02-TERRA/2026-03-13-2336-AR-VR-WEARABLE-LANDSCAPE.md",
+    "07-ARCHAION/MNEMOSYNE/2026-03-13-2336-MNEMOSYNE-LOG-OLD-TECH-NEW-TECH.md",
+    "07-ARCHAION/PROFILES/_NAME-CANDIDATE-LIST.md",
+    "_SCRIPTORIUM.md",
+    "07-ARCHAION/_-TRIARII.md",
+    "ART-ARIADNE-005.md",
+    "03-FOUNDRY/2026-03-13-2336-RELATIVTY-HADESVR-BUILD.md",
+    "000-ARIADNE/TEKMAR/ARTIFACTS/ARTIFACT-INDEX.md",
+    "README.md",
+    "02-TERRA/SEED-CONCEPTS/2026-03-13-0156-FARADAY-EMP-INFRASTRUCTURE.md",
+    "05-PANTHEON/GENERAL-AI-PROMPTS/_-X+V-SLEIPNIR.md",
+    "TEMPLATES/desktop.ini",
+    "08-LOGOS/ROSETTA-SYNTAX/desktop.ini",
+    "08-LOGOS/LANGUAGE-BRIDGES/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/WATER/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/SHELTER/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/MEDICAL/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/ELECTRICAL/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/COMMUNICATION/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/AGRICULTURE/desktop.ini",
+    "07-ARCHAION/STORAGE/STL-LIBRARY/desktop.ini",
+    "05-PANTHEON/SANGHA/CLAUDE-SONNET/SESSIONS/2026-03-13-0732-HOTKEYS-OBSIDIAN-SESSION.md",
+    "06-PRAXIS/_FACERE-MAXIMUS.md",
+    "06-PRAXIS/_FACERE-MINOR.md",
+    "04-TECHNE/SOCRATES/SRC/WAIT-STATE-CONFIG.md",
+    "06-PRAXIS/2026-03-13-0732-VIDZUR-HOTKEYS-SCRIPT.md",
+    "000-ARIADNE/_HOTKEY-REGISTRY.md",
+    "04-TECHNE/AUTOPOIETIC-ARCHITECTURE-SPEC.md",
+    "04-TECHNE/SOCRATES/SRC/WAIT-STATE.md",
+    "05-PANTHEON/_SYNOPSIS.md",
+    "Untitled.md",
+    "TEMPLATES/_ARACHNE.md",
+    "05-PANTHEON/SANGHA/CLAUDE-SONNET/_CLAUDE-PROTOCOL.md",
+    "05-PANTHEON/GENERAL-AI-PROMPTS/AI-GENERAL-SETTINGS-PROFILE.md",
+    "02-TERRA/SEED-CONCEPTS/Untitled.md",
+    "02-TERRA.md",
+    "Pasted image 20260312142044.png",
+    "000-ARIADNE/VIDZUR-VAULT-SPINE.canvas",
+    "Untitled.canvas",
+    "Pasted image 20260311044747.png",
+    "Pasted image 20260310023254.png",
+    "Pasted image 20260310023042.png",
+    "Pasted image 20260310014702.png",
+    "06-PRAXIS/ARCHAION/Pasted image 20260309040700.png"
+  ]
+}

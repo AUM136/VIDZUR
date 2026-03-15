@@ -1,0 +1,37 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2026 AUM136 / VIDZUR Project
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+
+PREAMBLE
+
+The GNU General Public License is a free, copyleft license for software and other kinds of works.
+
+When we speak of free software, we are referring to freedom, not price. Our General Public Licenses are designed to make sure that you have the freedom to distribute copies of free software (and charge for them if you wish), that you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things.
+
+To protect your rights, we need to prevent others from denying you these rights or asking you to surrender the rights. Therefore, you have certain responsibilities if you distribute copies of the software, or if you modify it: responsibilities to respect the freedom of others.
+
+For example, if you distribute copies of such a program, whether gratis or for a fee, you must pass on to the same freedom to the recipients. You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights.
+
+Developers that use the GNU GPL protect your rights with two steps: (1) assert copyright on the software, and (2) offer you this License giving you legal permission to copy, distribute and/or modify it.
+
+For the full license text, see: https://www.gnu.org/licenses/gpl-3.0.txt
+
+TERMS AND CONDITIONS
+
+0. Definitions. "This License" refers to version 3 of the GNU General Public License. "The Program" refers to any copyrightable work licensed under this License.
+
+1. Source Code. You may copy and distribute verbatim copies of the Program's source code as you receive it.
+
+2. Modifications. You may modify your copy or copies of the Program, provided that you also release those modifications under the terms of this License.
+
+3. Distribution. You may distribute the Program (modified or not) provided that you: (a) include this License, (b) keep intact all copyright notices, (c) give all recipients a copy of this License, and (d) make the source code available.
+
+4. No Additional Restrictions. You may not impose any further restrictions on the exercise of the rights granted or affirmed under this License.
+
+5. No Warranty. THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+VIDZUR Project — https://github.com/[YOUR-REPO]/vidzur
+Full GPL v3 text: https://www.gnu.org/licenses/gpl-3.0.txt

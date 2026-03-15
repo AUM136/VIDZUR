@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────
+# VIDZUR .gitignore
+# ─────────────────────────────────────────
+
+# ── PRIVATE VAULT (07-ARCHAION) ──────────
+# Never commit personal data, session memory, or media
+07-ARCHAION/
+**/MNEMOSYNE/
+**/PROFILES/
+**/STORAGE/
+
+# ── AI SESSION LOGS ──────────────────────
+05-PANTHEON/*/SESSIONS/
+05-PANTHEON/*/MNEMOSYNE/
+**/SESSION-LOG*
+**/MNEMOSYNE*
+
+# ── ENVIRONMENT & CONFIG ─────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── NODE.JS ──────────────────────────────
+node_modules/
+dist/
+build/
+*.js.map
+npm-debug.log*
+yarn-error.log
+
+# ── OBSIDIAN ─────────────────────────────
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+# Keep: .obsidian/app.json, .obsidian/graph.json (shared settings)
+
+# ── OS ARTIFACTS ─────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ── BACKUPS & TEMP ───────────────────────
+*.bak
+*.tmp
+*.temp
+*~
+Untitled*
+"Untitled *"
+
+# ── PERSONAL / SENSITIVE VAULT CONTENT ──
+**/AMENDMENTS/
+**/sortspec
+
+# ── OLLAMA MODEL CACHE ───────────────────
+# Don't commit model weights
+*.gguf
+*.bin
+
+# ── LOGS ─────────────────────────────────
+logs/
+*.log
+
+# ── TYPESCRIPT BUILD ─────────────────────
+tsconfig.tsbuildinfo

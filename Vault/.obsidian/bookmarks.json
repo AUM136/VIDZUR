@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1773131138829,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1773131113464,
+          "path": "000-ARIADNE/_VAULT-SORT-ORDER-GUIDE.md"
+        }
+      ],
+      "title": "VAULT-SORT-ORDER-GUIDE"
+    },
+    {
+      "type": "group",
+      "ctime": 1773412739245,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1773412802709,
+          "path": "_SCRIPTORIUM.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1773412816158,
+          "path": "06-PRAXIS/_FACERE-MINOR.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1773412830135,
+          "path": "06-PRAXIS/_FACERE-MAXIMUS.md"
+        }
+      ],
+      "title": "PRAXIS"
+    },
+    {
+      "type": "group",
+      "ctime": 1773421747869,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1773421732832,
+          "path": "07-ARCHAION/PROFILES/_NAME-CANDIDATE-LIST.md"
+        }
+      ],
+      "title": "LIST"
+    }
+  ]
+}
